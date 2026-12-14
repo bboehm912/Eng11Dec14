@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Raisin in the Sun | Domestic Aspiration</title>
+<style>
+:root{--ink:#24333e;--navy:#203d50;--blue:#eaf1f3;--gold:#a46b1e;--paper:#f8f5ee;--border:#c9d6d8;--green:#24613f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 "Segoe UI",Arial,sans-serif}
+header{background:var(--navy);color:#fff;padding:3rem 1.25rem}
+.wrap{max-width:980px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.13em;color:#edce95;font-size:.8rem;font-weight:700}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2}h1{font-size:clamp(2.2rem,6vw,4rem);margin:.5rem 0}header p{max-width:710px;font-size:1.1rem}
+nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:2}
+.nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:.7rem 1.25rem}
+nav a{font-weight:700;color:var(--navy);text-decoration:none}nav a:hover{text-decoration:underline}
+main{padding:1.25rem 1.25rem 4rem}section{scroll-margin-top:5rem;background:white;border:1px solid var(--border);border-radius:14px;padding:clamp(1.2rem,3vw,2rem);margin:1.25rem 0;box-shadow:0 6px 20px #203d500b}
+h2{color:var(--navy);font-size:1.9rem;margin:.5rem 0}h3{color:var(--navy);margin:.25rem 0 .6rem}
+.tag{display:inline-block;background:var(--blue);color:var(--navy);text-transform:uppercase;letter-spacing:.07em;font-size:.76rem;font-weight:800;padding:.25rem .7rem;border-radius:20px}
+.note{background:#fbf4e3;border-left:4px solid var(--gold);padding:.8rem 1rem;border-radius:4px}
+.card{border:1px solid var(--border);border-radius:10px;padding:1rem;margin:1rem 0}
+.slide{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(1rem,3vw,2rem);align-items:center;background:#f3f7f6;border:1px solid #d5e1df;border-radius:14px;padding:clamp(1.2rem,3vw,2rem);min-height:360px}
+.slide[hidden]{display:none}.slide h3{font-size:clamp(1.65rem,3vw,2.25rem);margin:.3rem 0 .7rem}.slide li{margin:.45rem 0}.slide p{margin:.55rem 0}.slide .eyebrow{color:#805316}
+.slide-art{background:#dce9e5;border-radius:12px;padding:1rem;display:grid;place-items:center;min-height:240px}.slide-art svg{display:block;width:100%;max-width:330px;height:auto}
+.slide-prompt{border-left:3px solid #b67a29;padding:.3rem .8rem;background:#fff8e9;font-size:.95rem}
+.deck-progress{width:100%;height:.55rem;accent-color:var(--gold);margin-top:1rem}.slide small{color:#52666c}
+.controls,.actions{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+button{font:inherit;font-weight:700;border:1px solid var(--navy);border-radius:8px;padding:.6rem 1rem;color:#fff;background:var(--navy);cursor:pointer}button.secondary{color:var(--navy);background:#fff}button:disabled{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:3px solid #bc812c;outline-offset:3px}
+.small{font-size:.87rem;color:#52666c}label,legend{font-weight:700}label{display:block;margin:.7rem 0 .3rem}
+textarea,input[type=text],select{width:100%;font:inherit;color:var(--ink);padding:.65rem;border:1px solid #9db1b5;border-radius:7px;background:#fff}textarea{min-height:90px;resize:vertical}
+fieldset{border:0;padding:0;margin:.7rem 0}.choices{display:grid;gap:.45rem}.choice{display:flex;gap:.55rem;align-items:flex-start;border:1px solid var(--border);border-radius:8px;padding:.55rem .7rem;font-weight:400;cursor:pointer;margin:0}
+.choice:has(input:checked){background:var(--blue);border-color:var(--navy)}input[type=radio]{accent-color:var(--navy);width:1.1rem;height:1.1rem;margin-top:.25rem;flex:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1rem}.feedback{min-height:1.4em;font-weight:700}.correct{color:var(--green)}.retry{color:#93411f}
+.printvalue{display:none;white-space:pre-wrap;overflow-wrap:anywhere}
+footer{text-align:center;color:#52666c;padding:0 1rem 2rem;font-size:.85rem}
+@media(max-width:600px){nav{position:static}.slide{min-height:0;grid-template-columns:1fr}.slide-art{min-height:0}.slide-art svg{max-width:230px}}
+@media print{body{background:#fff}header{background:#fff;color:#000;padding:0}nav,.controls,.actions,.status,.deck-progress{display:none!important}main{padding:0}section{border:0;border-bottom:1px solid #aaa;box-shadow:none;padding:.6rem 0}.slide[hidden]{display:grid!important}.slide{min-height:0;border:1px solid #ccc;margin:.5rem 0;break-inside:avoid}.slide-art{min-height:0}.slide-art svg{max-width:150px}textarea,input[type=text],select,.choices{display:none}.printvalue{display:block;white-space:pre-wrap;border-bottom:1px solid #aaa;min-height:1.5em}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="eyebrow">Grade 11 · Act I · Before reading on</div>
+ <h1>Domestic Aspiration</h1>
+ <p>Whose dreams shape a home? Explore how financial pressure, relationships, and outside influence can test a family’s choices.</p>
+</div></header>
+<nav aria-label="Lesson sections"><div class="wrap nav"><a href="#bellringer">Bellringer</a><a href="#lecture">Lecture slides</a><a href="#checkpoint">Checkpoint</a><a href="#work">Save work</a></div></nav>
+<main class="wrap">
+<p class="note"><strong>Where we stopped:</strong> Mama has told Walter that he dishonored his father’s memory. Use only what your class has read or watched so far. Lindner appears later, in Act II; we will consider outside pressure hypothetically rather than reveal what he does.</p>
+<form id="lesson-form">
+<section id="bellringer">
+ <span class="tag">Before the lecture · 5 minutes</span>
+ <h2>Bellringer: A dream and a decision</h2>
+ <p>Imagine a family hopes for a more secure future, but its members disagree about how to use limited money.</p>
+ <fieldset><legend>What should they consider first?</legend>
+  <div class="choices">
+   <label class="choice"><input type="radio" name="Bellringer priority" value="Immediate needs"> Immediate needs</label>
+   <label class="choice"><input type="radio" name="Bellringer priority" value="Long-term opportunities"> Long-term opportunities</label>
+   <label class="choice"><input type="radio" name="Bellringer priority" value="Everyone's voice"> Everyone’s voice in the decision</label>
+   <label class="choice"><input type="radio" name="Bellringer priority" value="Another priority"> Another priority</label>
+  </div>
+ </fieldset>
+ <label for="bell-why">Why? What might the family have to give up by choosing that priority?</label><textarea id="bell-why" name="Bellringer reasoning"></textarea>
+ <label for="bell-connection">Connect your thinking to a character or conflict from the portion of Act I you have seen.</label><textarea id="bell-connection" name="Bellringer connection"></textarea>
+</section>
+<section id="lecture">
+ <span class="tag">Teacher-guided · 10–15 minutes</span>
+ <h2>Lecture: Dreams under pressure</h2>
+ <p class="small">Use the buttons to advance. Pause for the short discussion or thinking task on each slide.</p>
+ <svg aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute">
+  <defs>
+   <symbol id="art-home" viewBox="0 0 300 230">
+    <circle cx="150" cy="112" r="95" fill="#f3d9a8"/><path d="M45 121 150 40l105 81" fill="none" stroke="#244252" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M67 111v92h166v-92L150 48z" fill="#f9f5eb" stroke="#244252" stroke-width="7" stroke-linejoin="round"/>
+    <rect x="119" y="146" width="52" height="57" rx="3" fill="#b77447"/><rect x="82" y="115" width="28" height="27" fill="#9dc2c0" stroke="#244252" stroke-width="4"/><rect x="190" y="115" width="28" height="27" fill="#9dc2c0" stroke="#244252" stroke-width="4"/>
+   </symbol>
+   <symbol id="art-dreams" viewBox="0 0 300 230">
+    <path d="M150 200V91M150 151 82 109M150 151l68-42" fill="none" stroke="#244252" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="150" cy="66" r="42" fill="#f3d9a8"/><circle cx="69" cy="91" r="38" fill="#b6d2c4"/><circle cx="231" cy="91" r="38" fill="#b0cbd3"/>
+    <path d="M132 70h36M139 60h22M145 48h10" stroke="#244252" stroke-width="5" stroke-linecap="round"/>
+    <path d="M50 104V80l19-14 19 14v24" fill="none" stroke="#244252" stroke-width="5"/><path d="m210 83 21-9 21 9-21 9zM218 91v10c8 7 19 7 27 0V91" fill="none" stroke="#244252" stroke-width="4"/>
+   </symbol>
+   <symbol id="art-memory" viewBox="0 0 300 230">
+    <rect x="47" y="36" width="206" height="158" rx="9" fill="#f9f5eb" stroke="#244252" stroke-width="6"/><path d="M47 64h206" stroke="#244252" stroke-width="5"/>
+    <rect x="68" y="83" width="84" height="61" rx="4" fill="#d2e3df"/><path d="M167 92h59M167 108h50M167 124h55" stroke="#78928b" stroke-width="5" stroke-linecap="round"/>
+    <path d="M78 125c13-23 42-23 55 0M105 99a10 10 0 1 0 0 .1" fill="none" stroke="#527c70" stroke-width="5"/><path d="M69 163h157" stroke="#b98446" stroke-width="5"/>
+   </symbol>
+   <symbol id="art-tension" viewBox="0 0 300 230">
+    <path d="M42 186h55v-43h54v-46h54V53h53" fill="none" stroke="#244252" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="44" cy="186" r="14" fill="#9dc8b3"/><circle cx="151" cy="97" r="14" fill="#e1b96e"/><circle cx="258" cy="53" r="14" fill="#c7745a"/>
+    <path d="M61 49h65M61 64h46M207 169h45M207 184h34" stroke="#91aaa1" stroke-width="5" stroke-linecap="round"/>
+   </symbol>
+   <symbol id="art-voices" viewBox="0 0 300 230">
+    <path d="M35 42h134a18 18 0 0 1 18 18v53a18 18 0 0 1-18 18h-62l-29 24v-24H53a18 18 0 0 1-18-18V60a18 18 0 0 1 18-18z" fill="#f9f5eb" stroke="#244252" stroke-width="5"/>
+    <path d="M133 143h97l29 23v-23h4a12 12 0 0 0 12-12V96a12 12 0 0 0-12-12h-58" fill="#f3d9a8" stroke="#244252" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M62 72h95M62 91h75M62 109h60M158 109h92M158 125h70" stroke="#78928b" stroke-width="5" stroke-linecap="round"/>
+   </symbol>
+   <symbol id="art-scales" viewBox="0 0 300 230">
+    <path d="M150 42v142M105 197h90M116 185h68M60 75h180M150 42l-12 15h24z" fill="none" stroke="#244252" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M80 76 52 133h56zM220 76l-28 57h56z" fill="#f3d9a8" stroke="#244252" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M41 133c5 20 70 20 78 0M181 133c5 20 70 20 78 0" fill="#b6d2c4" stroke="#244252" stroke-width="5"/>
+   </symbol>
+   <symbol id="art-plant" viewBox="0 0 300 230">
+    <circle cx="150" cy="107" r="96" fill="#f3d9a8"/><path d="M150 164V91M149 132c-30-2-45-21-46-38 30-2 46 12 46 38M151 115c26-3 40-20 41-38-25-1-40 11-41 38" fill="#659b7c" stroke="#244252" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M104 165h92l-12 43h-68z" fill="#b77447" stroke="#244252" stroke-width="6" stroke-linejoin="round"/><path d="M99 164h102" stroke="#244252" stroke-width="7" stroke-linecap="round"/>
+   </symbol>
+   <symbol id="art-question" viewBox="0 0 300 230">
+    <circle cx="150" cy="115" r="93" fill="#f3d9a8"/><path d="M121 82c0-22 15-35 33-35 20 0 34 12 34 30 0 15-9 24-22 32-11 7-16 13-16 27" fill="none" stroke="#244252" stroke-width="12" stroke-linecap="round"/><circle cx="150" cy="167" r="7" fill="#244252"/>
+    <path d="m52 60 11 8M239 54l-10 10M57 166l13-5M245 161l-13-5" stroke="#729b8a" stroke-width="6" stroke-linecap="round"/>
+   </symbol>
+  </defs>
+ </svg>
+ <div aria-live="polite">
+  <article class="slide">
+   <div><p class="eyebrow">01 · Big idea</p><h3>More than four walls</h3><p>A home can mean security, belonging, dignity, and possibility—not just a place to live.</p><p class="slide-prompt"><strong>Quick talk:</strong> Which word matters most to you when you think about home?</p></div>
+   <div class="slide-art" role="img" aria-label="Illustration of a house"><svg viewBox="0 0 300 230" aria-hidden="true"><use href="#art-home"/></svg></div>
+  </article>
+  <article class="slide" hidden>
+   <div><p class="eyebrow">02 · Setting</p><h3>A household under pressure</h3><p>The Youngers share a crowded space and face limited resources. The setting helps us understand why everyday decisions carry weight.</p><p class="slide-prompt"><strong>Notice:</strong> What detail from the apartment or family routine reveals a need?</p></div>
+   <div class="slide-art" role="img" aria-label="Illustration of a home"><svg viewBox="0 0 300 230" aria-hidden="true"><use href="#art-home"/></svg></div>
+  </article>
+  <article class="slide" hidden>
+   <div><p class="eyebrow">03 · Character</p><h3>One family. Many dreams.</h3><p>Walter hopes for economic opportunity. Mama connects the money to her husband and her family’s future. Beneatha has ambitions of her own.</p><p class="slide-prompt"><strong>Turn and talk:</strong> How can people care about the same family yet imagine different futures?</p></div>
+   <div class="slide-art" role="img" aria-label="Illustration of three connected symbols for home, money, and education"><svg viewBox="0 0 300 230" aria-hidden="true"><use href="#art-dreams"/></svg></div>
+  </article>
+  <article class="slide" hidden>
+   <div><p class="eyebrow">04 · Symbol and meaning</p><h3>Money carries a story</h3><p>For Mama, the insurance payment is tied to her husband’s life and memory. For Walter, it represents a possible opportunity.</p><p class="slide-prompt"><strong>Think:</strong> Why can the same money mean such different things to two people?</p></div>
+   <div class="slide-art" role="img" aria-label="Illustration of a document and a family memory"><svg viewBox="0 0 300 230" aria-hidden="true"><use href="#art-memory"/></svg></div>
+  </article>
+  <article class="slide" hidden>
+   <div><p class="eyebrow">05 · Trace the plot</p><h3>Tension rises in steps</h3><ol><li>Limited resources create pressure.</li><li>Different hopes compete.</li><li>Words about Walter’s father make the disagreement personal.</li></ol><p class="slide-prompt"><strong>Find a clue:</strong> What earlier moment helps explain that last step?</p></div>
+   <div class="slide-art" role="img" aria-label="Illustration of three rising steps representing escalating tension"><svg viewBox="0 0 300 230" aria-hidden="true"><use href="#art-tension"/></svg></div>
+  </article>
+  <article class="slide" hidden>
+   <div><p class="eyebrow">06 · Perspective</p><h3>Listen from both sides</h3><p>Walter wants his ideas taken seriously. Mama’s words show how deeply she feels the connection between the money and her husband’s memory.</p><p class="slide-prompt"><strong>Partner task:</strong> Explain one concern each might have without deciding who is right.</p></div>
+   <div class="slide-art" role="img" aria-label="Illustration of two overlapping speech bubbles"><svg viewBox="0 0 300 230" aria-hidden="true"><use href="#art-voices"/></svg></div>
+  </article>
+  <article class="slide" hidden>
+   <div><p class="eyebrow">07 · Ethical lens</p><h3>A choice has more than a price</h3><ul><li><strong>Economic:</strong> What could be gained or lost?</li><li><strong>Ethical:</strong> Who is respected or harmed?</li><li><strong>Relational:</strong> What happens to trust?</li></ul><p class="slide-prompt"><strong>Discuss:</strong> Can an attractive financial choice still raise ethical concerns?</p></div>
+   <div class="slide-art" role="img" aria-label="Illustration of a balance scale"><svg viewBox="0 0 300 230" aria-hidden="true"><use href="#art-scales"/></svg></div>
+  </article>
+  <article class="slide" hidden>
+   <div><p class="eyebrow">08 · Close reading</p><h3>A small thing can matter</h3><p>Consider Mama’s plant. She continues caring for it even when conditions are not ideal. What might that action suggest about her hopes or values?</p><p class="slide-prompt"><strong>Support it:</strong> Offer an interpretation and point to a detail. Another reading may also be reasonable.</p></div>
+   <div class="slide-art" role="img" aria-label="Illustration of a green plant in a pot"><svg viewBox="0 0 300 230" aria-hidden="true"><use href="#art-plant"/></svg></div>
+  </article>
+  <article class="slide" hidden>
+   <div><p class="eyebrow">09 · Hypothetical</p><h3>When an outsider weighs in</h3><p>Imagine someone outside a family tries to influence a decision about its future. This is an invented situation, not a summary of a later scene.</p><p class="slide-prompt"><strong>Ask:</strong> What does the outsider want? Who benefits? Is the family free to decide?</p></div>
+   <div class="slide-art" role="img" aria-label="Illustration of a question mark surrounded by rays"><svg viewBox="0 0 300 230" aria-hidden="true"><use href="#art-question"/></svg></div>
+  </article>
+  <article class="slide" hidden>
+   <div><p class="eyebrow">10 · Predict</p><h3>Evidence, not spoilers</h3><p>Karl Lindner appears later, in Act II. For now, do not assume what he says or does. Predict how one Younger might respond to outside pressure.</p><p class="slide-prompt"><strong>Try:</strong> “I predict ___ because, in the portion of Act I we have seen, ___.”</p></div>
+   <div class="slide-art" role="img" aria-label="Illustration of a question mark surrounded by rays"><svg viewBox="0 0 300 230" aria-hidden="true"><use href="#art-question"/></svg></div>
+  </article>
+ </div>
+ <progress class="deck-progress" id="deck-progress" aria-label="Slide progress" max="10" value="1"></progress>
+ <div class="controls"><button type="button" class="secondary" id="prev">Previous</button><button type="button" id="next">Next slide</button><span id="slide-count" class="small" role="status"></span></div>
+</section>
+<section id="checkpoint">
+ <span class="tag">Independent checkpoint</span>
+ <h2>Map the tension. Weigh the choices.</h2>
+ <p>Use your text or notes. Predictions and interpretations can differ; support them with details from the portion of Act I you know.</p>
+ <div class="card">
+  <fieldset><legend>1. Which idea best explains why the family’s disagreement about money becomes so emotional?</legend>
+   <div class="choices">
+    <label class="choice"><input type="radio" name="Money conflict" value="different meanings"> The money represents different hopes and memories to different family members.</label>
+    <label class="choice"><input type="radio" name="Money conflict" value="no one has dreams"> No one in the family has a dream for the future.</label>
+    <label class="choice"><input type="radio" name="Money conflict" value="outsider has decided"> An outsider has already made the family’s decision.</label>
+   </div>
+  </fieldset><button type="button" class="secondary" id="check-q1">Check my answer</button><p class="feedback" id="q1-feedback" role="status"></p>
+ </div>
+ <div class="card">
+  <h3>2. Tension map</h3>
+  <p>Describe the conflict’s development using details you have encountered. You may paraphrase and include a page or scene reference.</p>
+  <div class="grid">
+   <div><label for="pressure">First: What pressure or need exists?</label><textarea id="pressure" name="Tension map - pressure"></textarea></div>
+   <div><label for="goals">Next: Which goals or perspectives differ?</label><textarea id="goals" name="Tension map - competing goals"></textarea></div>
+   <div><label for="escalation">Then: How does Mama and Walter’s conversation raise the stakes?</label><textarea id="escalation" name="Tension map - escalation"></textarea></div>
+  </div>
+ </div>
+ <div class="card">
+  <h3>3. Perspective switch</h3>
+  <label for="character">Choose whose perspective you will consider.</label>
+  <select id="character" name="Perspective character"><option value="">Choose a character</option><option>Mama</option><option>Walter</option><option>Ruth</option><option>Beneatha</option><option>Travis</option></select>
+  <label for="perspective">What might this character want, and why? Support your answer with a specific detail.</label><textarea id="perspective" name="Perspective and evidence"></textarea>
+  <label for="different">How might another family member see the same situation differently?</label><textarea id="different" name="Different perspective"></textarea>
+ </div>
+ <div class="card">
+  <h3>4. Ethical choice: a hypothetical offer</h3>
+  <p>An outside adviser recommends a risky investment that could help a family reach its goals, but asks for an upfront fee. The family has not yet decided. This scenario is invented for discussion; it is not a summary of a later scene.</p>
+  <fieldset><legend>Which question would you ask first?</legend>
+   <div class="choices">
+    <label class="choice"><input type="radio" name="Ethical first question" value="Financial consequences"> What are the financial consequences for the family?</label>
+    <label class="choice"><input type="radio" name="Ethical first question" value="Outside interests and fairness"> Whose interests does the offer serve, and is it fair?</label>
+    <label class="choice"><input type="radio" name="Ethical first question" value="Family voices"> Have all family members had a voice?</label>
+   </div>
+  </fieldset>
+  <label for="ethical">Explain your choice. Identify one possible economic consequence and one ethical or relationship concern.</label><textarea id="ethical" name="Hypothetical economic and ethical reasoning"></textarea>
+ </div>
+ <div class="card">
+  <h3>5. Predict and support</h3>
+  <label for="prediction">If someone outside the family challenged the Youngers’ plans, how might one character respond? Use a detail from Act I to explain your prediction.</label><textarea id="prediction" name="Prediction and Act I evidence"></textarea>
+  <label for="question">What question would you ask before judging that character’s choice?</label><textarea id="question" name="Question before judging"></textarea>
+ </div>
+</section>
+<section id="work">
+ <h2>Keep your work</h2>
+ <p>Responses save in this browser on this device when browser storage is available. Download a copy before switching devices or clearing browser data.</p>
+ <label for="student">Name (optional)</label><input id="student" name="Student name" type="text" autocomplete="name">
+ <div class="actions"><button type="button" id="download">Download responses</button><button type="button" class="secondary" id="print">Print / Save as PDF</button><button type="button" class="secondary" id="clear">Clear responses</button></div>
+ <p id="status" class="small status" role="status" aria-live="polite"></p>
+</section>
+</form>
+</main>
+<footer>Bring your own copy of the play. Predictions are supported possibilities, not spoilers.</footer>
+<script>
+(() => {
+ const form=document.getElementById('lesson-form');
+ const fields=Array.from(form.querySelectorAll('input, textarea, select'));
+ const status=document.getElementById('status');
+ const key='raisin-act-one-domestic-aspiration-v1';
+ const slides=Array.from(document.querySelectorAll('.slide'));
+ const prev=document.getElementById('prev'), next=document.getElementById('next');
+ let current=0, storageOK=true;
+ function showSlide(index){
+  current=index;
+  slides.forEach((slide,i)=>{slide.hidden=i!==index;});
+  prev.disabled=index===0;next.disabled=index===slides.length-1;
+  document.getElementById('slide-count').textContent=`Slide ${index+1} of ${slides.length}`;
+  const progress=document.getElementById('deck-progress');
+  progress.max=slides.length;progress.value=index+1;
+ }
+ prev.addEventListener('click',()=>showSlide(current-1));
+ next.addEventListener('click',()=>showSlide(current+1));
+ showSlide(0);
+ function isChoice(field){return field.type==='radio'||field.type==='checkbox';}
+ function save(){
+  if(!storageOK)return;
+  try{
+   const data=fields.map(field=>({name:field.name,value:isChoice(field)?field.checked:field.value}));
+   localStorage.setItem(key,JSON.stringify(data));
+   status.textContent='Saved on this device.';
+  }catch(error){storageOK=false;status.textContent='Browser storage is unavailable. Download your work before leaving this page.';}
+ }
+ try{
+  const saved=localStorage.getItem(key);
+  if(saved){
+   const data=JSON.parse(saved);
+   if(!Array.isArray(data)||data.length!==fields.length||data.some((item,i)=>!item||item.name!==fields[i].name||typeof item.value!==(isChoice(fields[i])?'boolean':'string')))throw new Error('Saved responses do not match this form.');
+   fields.forEach((field,i)=>{if(isChoice(field))field.checked=data[i].value;else field.value=data[i].value;});
+   status.textContent='Previous responses restored on this device.';
+  }else status.textContent='Responses will save as you work.';
+ }catch(error){storageOK=false;status.textContent='Saved responses could not be loaded or storage is unavailable. Download your work before leaving this page.';}
+ form.addEventListener('input',save);form.addEventListener('change',save);
+ form.addEventListener('submit',event=>event.preventDefault());
+ document.getElementById('check-q1').addEventListener('click',()=>{
+  const selected=form.querySelector('input[name="Money conflict"]:checked');
+  const feedback=document.getElementById('q1-feedback');
+  if(!selected){feedback.textContent='Choose an answer first.';feedback.className='feedback retry';return;}
+  if(selected.value==='different meanings'){feedback.textContent='Yes. The money carries different hopes and memories for the family.';feedback.className='feedback correct';}
+  else{feedback.textContent='Try again: consider what the money represents to different family members.';feedback.className='feedback retry';}
+ });
+ form.addEventListener('change',event=>{
+  if(event.target.name==='Money conflict')document.getElementById('q1-feedback').textContent='';
+ });
+ function responseGroups(){
+  const groups=new Map();
+  fields.forEach(field=>{
+   if(isChoice(field)){if(!groups.has(field.name))groups.set(field.name,[]);if(field.checked)groups.get(field.name).push(field.value);}
+   else groups.set(field.name,[field.value.trim()]);
+  });
+  return Array.from(groups,([name,items])=>`${name}:\n${items.filter(Boolean).join(', ')||'(No response)'}\n`).join('\n');
+ }
+ document.getElementById('download').addEventListener('click',()=>{
+  const blob=new Blob(['A Raisin in the Sun: Domestic Aspiration\n\n'+responseGroups()],{type:'text/plain;charset=utf-8'});
+  const url=URL.createObjectURL(blob), link=document.createElement('a');
+  link.href=url;link.download='Raisin_Act_I_Domestic_Aspiration_Responses.txt';document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ });
+ function preparePrint(){
+  document.querySelectorAll('.printvalue').forEach(element=>element.remove());
+  const handled=new Set();
+  fields.forEach(field=>{
+   if(isChoice(field)&&handled.has(field.name))return;
+   const value=isChoice(field)?fields.filter(item=>item.name===field.name&&item.checked).map(item=>item.value).join(', '):field.value.trim();
+   const output=document.createElement('div');output.className='printvalue';output.textContent=value||'____________________________';
+   (isChoice(field)?field.closest('.choices'):field).insertAdjacentElement('afterend',output);
+   if(isChoice(field))handled.add(field.name);
+  });
+ }
+ document.getElementById('print').addEventListener('click',()=>{preparePrint();window.print();});
+ window.addEventListener('beforeprint',preparePrint);
+ document.getElementById('clear').addEventListener('click',()=>{
+  if(!window.confirm('Clear all responses saved on this device?'))return;
+  form.reset();
+  document.getElementById('q1-feedback').textContent='';
+  try{localStorage.removeItem(key);storageOK=true;status.textContent='Responses cleared.';}
+  catch(error){storageOK=false;status.textContent='Could not clear saved browser data. Your on-screen responses are cleared; download any work you need.';}
+ });
+})();
+</script>
+</body>
+</html>
